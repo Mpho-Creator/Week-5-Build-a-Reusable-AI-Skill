@@ -1,0 +1,6 @@
+gho_code,gho_display,country,region_code,year,numeric,low,high
+WHOSIS_000001,Life expectancy at birth,Kenya,AFR,2020,66.7,64.2,69.1
+WHOSIS_000001,Life expectancy at birth,Ghana,AFR,2020,64.1,61.8,66.4
+WHOSIS_000001,Life expectancy at birth,Nigeria,AFR,2019,54.3,,
+WHOSIS_000001,Life expectancy at birth,Ethiopia,AFR,2020,65.5,63.0,68.0
+WHOSIS_000001,Life expectancy at birth,Uganda,AFR,2018,63.4,61.1,65.7

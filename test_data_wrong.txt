@@ -1,0 +1,4 @@
+This is a research narrative about global health trends.
+In 2020, WHO reported significant increases in malaria cases.
+The IHME GBD study estimated 627,000 malaria deaths globally.
+Further analysis is needed to reconcile these estimates.

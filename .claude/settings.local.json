@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 .agents/skills/health-data-inspector/scripts/inspect.py test_data_who.csv)",
+      "Read(//private/tmp/**)",
+      "Bash(python3 /Users/mphoolatotse/Documents/GitHub/week-5-build-a-reusable-skill/.agents/skills/health-data-inspector/scripts/inspect.py /Users/mphoolatotse/Documents/GitHub/week-5-build-a-reusable-skill/test_data_who.csv)",
+      "Bash(pip3 --version)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/**)",
+      "Read(//Users/mphoolatotse/.pyenv/**)",
+      "Bash(python3.14 -c \"import pandas; print\\(pandas.__version__\\)\")",
+      "Bash(python3.14 -m pip install pandas --quiet)",
+      "Bash(python3.14 /Users/mphoolatotse/Documents/GitHub/week-5-build-a-reusable-skill/.agents/skills/health-data-inspector/scripts/inspect.py /Users/mphoolatotse/Documents/GitHub/week-5-build-a-reusable-skill/test_data_who.csv)"
+    ]
+  }
+}
